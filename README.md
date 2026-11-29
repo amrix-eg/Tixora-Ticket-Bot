@@ -171,23 +171,26 @@ Tixora uses environment variables to manage its configuration.
 
 [![animated-line](https://github.com/readme-SVG/animated-line/blob/main/STORAGE/line-svg-7903E9.svg)](https://github.com/readme-SVG/animated-line)
 
+
 ## </> Developers
 
 **Developed by [Amrix](https://github.com/amrix-eg) & [Raed Mosaed](https://github.com/raedmosaed0)**
 
 ## License
 
-This project is distributed under a proprietary license. All rights are reserved by the copyright owner.
+This project is distributed under a proprietary license. All rights are reserved by **Amrix & Raed Mosaed**.
 
 > [!WARNING]
-> Unauthorized copying, modification, redistribution, or reuse of this project's source code is prohibited without prior written permission. The Tixora name, logo, branding, and visual identity may not be reused or represented as part of modified or redistributed versions.
+> Unauthorized copying, modification, redistribution, or reuse of this project's source code is prohibited without prior written permission from the copyright owners. The Tixora name, logo, branding, and visual identity may not be reused or represented as part of modified or redistributed versions.
 
 See the [LICENSE](LICENSE) file for the full license terms.
 
 ## Copyright
 
 <p align="left">
-  <b>© 2026 Raed Mosaed. All Rights Reserved.</b>
+  <b>© 2026 Amrix & Raed Mosaed. All Rights Reserved.</b>
 </p>
 
-This project is proprietary. Unauthorized copying, modification, distribution, or reuse of this project's source code is prohibited without prior written permission from the copyright owner.
+Tixora is a proprietary project jointly developed and owned by **Amrix & Raed Mosaed**. All rights to the source code, project identity, branding, and related materials are reserved by their respective copyright owners.
+
+Unauthorized copying, modification, distribution, or reuse of this project or any part of its materials is prohibited without prior written permission from both copyright owners.
