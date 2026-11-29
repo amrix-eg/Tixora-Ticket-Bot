@@ -1,1 +1,1 @@
-"""Ticket system: business logic, views and modals.""
+"""Ticket system: business logic, views and modals."""
