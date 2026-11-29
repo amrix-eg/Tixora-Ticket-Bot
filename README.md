@@ -171,17 +171,9 @@ Tixora uses environment variables to manage its configuration.
 
 [![animated-line](https://github.com/readme-SVG/animated-line/blob/main/STORAGE/line-svg-7903E9.svg)](https://github.com/readme-SVG/animated-line)
 
-## Developer
+## </> Developers
 
-<p align="left">
-  <a href="https://amrix.org" target="_blank">
-    <img src="https://img.shields.io/badge/Developed%20By-Amrix-5865F2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Developed By Amrix">
-  </a>
- &
-  <a href="https://raed-mosaed.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Developed%20By-Raed%20Mosaed-5865F2?style=for-the-badge&logo=github&logoColor=white" alt="Developed By Raed Mosaed">
-  </a>
-</p>
+**Developed by [Amrix](https://github.com/amrix-eg) & [Raed Mosaed](https://github.com/raedmosaed0)**
 
 ## License
 
