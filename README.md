@@ -174,6 +174,10 @@ Tixora uses environment variables to manage its configuration.
 ## Developer
 
 <p align="left">
+  <a href="https://amrix.org" target="_blank">
+    <img src="https://img.shields.io/badge/Developed%20By-Amrix-5865F2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Developed By Amrix">
+  </a>
+ &
   <a href="https://raed-mosaed.vercel.app/" target="_blank">
     <img src="https://img.shields.io/badge/Developed%20By-Raed%20Mosaed-5865F2?style=for-the-badge&logo=github&logoColor=white" alt="Developed By Raed Mosaed">
   </a>
